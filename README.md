@@ -15,3 +15,7 @@ python examples/run_eval.py
 
 ## Scope
 This project focuses on reproducible evaluation protocol design rather than model training.
+
+## Output
+- Overall accuracy
+- Per-modality accuracy (image/text)
